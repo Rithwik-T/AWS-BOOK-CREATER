@@ -18,7 +18,7 @@ AWS Book Helper is a professional print-ready PDF interior generator and publish
 
 ### 1. Clone from GitHub
 ```bash
-git clone https://github.com/Rithwik-T/aws-book-helper.git
+git clone https://github.com/Rithwik-T/AWS-BOOK-CREATER.git
 cd aws-book-helper
 ```
 
