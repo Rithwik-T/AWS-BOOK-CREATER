@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "printforge"
+version = "1.0.0"
+description = "Print-ready PDF interior generator built on ReportLab for books, planners, notebooks, and puzzles."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "reportlab>=3.6.0",
+    "click>=8.0.0",
+    "pyyaml>=6.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pypdf>=3.0.0"
+]
+
+[project.scripts]
+awsbookhelper = "printforge.cli:main"
+printforge = "printforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["printforge", "printforge.*"]

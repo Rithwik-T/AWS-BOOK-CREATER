@@ -1,0 +1,6 @@
+{
+  "name": "AWS Book Helper",
+  "description": "Print-ready PDF interior generator and publisher suite for books, planners, notebooks, and puzzles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
