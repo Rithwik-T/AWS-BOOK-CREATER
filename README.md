@@ -28,9 +28,9 @@ If you want to run and host the web application yourself locally or on a server:
    cd AWS-BOOK-CREATER
    ```
 
-2. Install Dependencies:
+2. Install Node Dependencies:
    ```bash
-   npm install
+   npm install --legacy-peer-deps
    ```
 
 3. Run the Development Server:
