@@ -1,6 +1,6 @@
 # AWS Book Helper
 
-AWS Book Helper is a professional print-ready PDF interior generator and publisher suite built on ReportLab for books, planners, notebooks, and puzzles.
+AWS Book Helper is a professional print-ready PDF interior generator and publisher suite built on ReportLab for books, planners, notebooks, and puzzles. It is available both as a Python CLI library and as a self-hostable Web Studio.
 
 ## Features
 - **Print Geometry & Bleed Engine:** Trim size presets (`5x8`, `6x9`, `8x10`, `8.5x11`), automatic bleed support (`0.125"`), and dynamic gutter calculation based on total page count.
@@ -14,21 +14,49 @@ AWS Book Helper is a professional print-ready PDF interior generator and publish
 
 ---
 
-## Installation & Quick Start
+## 🌐 Host the Web Studio Yourself
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/Rithwik-T/AWS-BOOK-CREATER.git
-cd AWS-BOOK-CREATER
-```
+If you want to run and host the web application yourself locally or on a server:
 
-### 2. Set Up Virtual Environment (Recommended)
+### Prerequisites
+- Node.js (v18+)
+
+### Steps
+1. Clone the Repository:
+   ```bash
+   git clone https://github.com/Rithwik-T/AWS-BOOK-CREATER.git
+   cd AWS-BOOK-CREATER
+   ```
+
+2. Install Dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the Development Server:
+   ```bash
+   npm run dev
+   ```
+   Open `http://localhost:3000` in your browser.
+
+4. Build for Production:
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 💻 Python CLI Installation & Quick Start
+
+*Note: ReportLab requires **Python 3.10+**. Ensure your environment is running Python 3.10 or higher.*
+
+### 1. Set Up Virtual Environment (Python 3.10+)
 ```bash
-python3 -m venv .venv
+python3.10 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install in Editable Mode
+### 2. Install in Editable Mode
 ```bash
 pip install --upgrade pip
 pip install -e .
