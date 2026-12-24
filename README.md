@@ -14,32 +14,32 @@ AWS Book Helper is a professional print-ready PDF interior generator and publish
 
 ---
 
-## Getting Started
+## Installation & Quick Start
 
-### 1. Clone from GitHub
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/Rithwik-T/AWS-BOOK-CREATER.git
-cd aws-book-helper
+cd AWS-BOOK-CREATER
 ```
 
-### 2. Pull Latest Changes
-```bash
-git pull origin main
-```
-
-### 3. Set Up Local Python Environment
+### 2. Set Up Virtual Environment (Recommended)
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
+```
+
+### 3. Install in Editable Mode
+```bash
 pip install --upgrade pip
-pip install -e ".[dev]"
+pip install -e .
 ```
 
 ---
 
 ## Running Tests
-Run the pytest test suite to verify geometry, templates, and CLI commands:
+Run the pytest test suite:
 ```bash
+pip install -e ".[dev]"
 pytest
 ```
 
@@ -60,11 +60,6 @@ awsbookhelper list-sizes
 Build a print-ready PDF interior:
 ```bash
 awsbookhelper build --template lined --size 6x9 --pages 120 --bleed --title "My Notebook" -o output.pdf
-```
-
-Build from a configuration file (`book.yaml`):
-```bash
-awsbookhelper build --config book.yaml
 ```
 
 ---

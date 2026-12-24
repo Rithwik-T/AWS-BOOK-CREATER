@@ -7,7 +7,7 @@ name = "printforge"
 version = "1.0.0"
 description = "Print-ready PDF interior generator built on ReportLab for books, planners, notebooks, and puzzles."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.9"
 dependencies = [
     "reportlab>=3.6.0",
     "click>=8.0.0",
